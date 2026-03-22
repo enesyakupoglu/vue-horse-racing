@@ -1,0 +1,36 @@
+@use 'theme';
+@use 'reset';
+@use 'animations';
+
+#app {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+
+  &::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(
+        ellipse 120% 80% at 10% -10%,
+        var(--app-atmosphere-1),
+        transparent 55%
+      ),
+      radial-gradient(
+        ellipse 90% 60% at 100% 20%,
+        var(--app-atmosphere-2),
+        transparent 50%
+      ),
+      linear-gradient(
+        180deg,
+        var(--app-atmosphere-3) 0%,
+        var(--color-bg-primary) 42%,
+        var(--color-bg-primary) 100%
+      );
+  }
+}

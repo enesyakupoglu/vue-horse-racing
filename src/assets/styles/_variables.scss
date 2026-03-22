@@ -1,0 +1,42 @@
+// Layout
+$sidebar-width: 280px;
+$header-height: 60px;
+$border-radius: 8px;
+$border-radius-sm: 4px;
+// Rounded rows inside narrow panels (schedule, results)
+$radius-panel-row: 6px;
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-2xl: 48px;
+
+// Typography
+$font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+$font-size-xs: 0.75rem;
+$font-size-sm: 0.875rem;
+$font-size-base: 1rem;
+$font-size-lg: 1.25rem;
+$font-size-xl: 1.5rem;
+$font-size-2xl: 2rem;
+
+// Track
+$track-lane-height: 42px;
+$track-lane-gap: 4px;
+$track-lane-index-width: 30px;
+$track-lane-name-width: 148px;
+$track-lane-badge-width: 30px;
+
+// Transitions
+$transition-fast: 150ms ease;
+$transition-base: 250ms ease;
+$transition-slow: 400ms ease;
+
+// Breakpoints
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
